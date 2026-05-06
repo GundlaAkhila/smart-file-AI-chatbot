@@ -1,0 +1,10 @@
+flask
+ollama
+langchain
+langchain-community
+chromadb
+pypdf
+sentence-transformers
+docx2txt
+python-pptx
+unstructured
